@@ -1,0 +1,205 @@
+# =============================================================================
+# Dressr — repo-wide ignore list
+# Mobile (Expo) and backend (FastAPI) each have workspace-local .gitignore
+# files too; this root file catches the cross-cutting stuff.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# OS / filesystem
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------------------------------------
+# Editors / IDEs
+# -----------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+.fleet/
+.cursor/
+.project
+.classpath
+.settings/
+
+# -----------------------------------------------------------------------------
+# Env / secrets — real env files never land in git.
+# .env.example is the committed template.
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+
+# Service-account keys and signing material
+*-key.json
+service-account*.json
+google-services.json
+GoogleService-Info.plist
+firebase-adminsdk-*.json
+*.pem
+*.p8
+*.p12
+*.key
+*.keystore
+*.jks
+*.mobileprovision
+*.cer
+*.der
+*.pfx
+
+# -----------------------------------------------------------------------------
+# Node / npm / yarn / pnpm
+# -----------------------------------------------------------------------------
+node_modules/
+.pnp/
+.pnp.js
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# -----------------------------------------------------------------------------
+# Expo / React Native / Metro
+# -----------------------------------------------------------------------------
+.expo/
+.expo-shared/
+expo-env.d.ts
+dist/
+web-build/
+.metro-health-check*
+.kotlin/
+*.orig.*
+
+# Generated native folders (Expo prebuild output — we manage via EAS)
+ios/
+android/
+
+# Build outputs
+*.ipa
+*.apk
+*.aab
+*.xcarchive
+*.dSYM.zip
+*.dSYM/
+
+# EAS / store-submission secrets
+mobile/secrets/*
+!mobile/secrets/.gitkeep
+eas.json.local
+
+# -----------------------------------------------------------------------------
+# Python / FastAPI backend
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.eggs/
+build/
+develop-eggs/
+downloads/
+parts/
+sdist/
+wheels/
+pip-wheel-metadata/
+.installed.cfg
+MANIFEST
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+backend/venv/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.cache
+.hypothesis/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Alembic — migrations ARE committed; local DB files are not
+*.sqlite
+*.sqlite3
+*.db
+
+# -----------------------------------------------------------------------------
+# Logs, temp files, crash reports
+# -----------------------------------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+.turbo/
+*.tmp
+crash.log
+crashlytics.log
+
+# -----------------------------------------------------------------------------
+# Local tooling / caches / AI editor configs
+# -----------------------------------------------------------------------------
+.claude/
+.cursor/
+.aider*
+.continue/
+.devcontainer.local/
+
+# Uploaded / generated fixture blobs during manual testing
+tmp-uploads/
+backend/tmp/
+mobile/tmp/
+*.gen.jpg
+*.gen.png
+
+# -----------------------------------------------------------------------------
+# Sentry / source maps / debug artefacts
+# -----------------------------------------------------------------------------
+.sentryclirc
+sentry.properties
+*.map
+
+# -----------------------------------------------------------------------------
+# CI / infra artefacts
+# -----------------------------------------------------------------------------
+.github/*.local
+cloudbuild.local.yaml
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# root folder
+docs/
+CLAUDE.md

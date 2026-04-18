@@ -1,0 +1,61 @@
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--cov=app",
+    "--cov-report=term-missing",
+    "--cov-fail-under=40",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning:pydantic.*",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["app"]
+omit = [
+    "app/prompts.py",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+extend-exclude = ["alembic/versions"]
+
+[tool.ruff.lint]
+select = [
+    "E", "F", "W",   # pyflakes + pycodestyle
+    "I",              # isort
+    "B",              # bugbear
+    "UP",             # pyupgrade
+    "SIM",            # simplify
+    "C4",             # comprehensions
+    "TRY",            # exception handling
+    "PL",             # pylint subset
+]
+ignore = [
+    "E501",           # line length (formatter handles)
+    "TRY003",         # long messages inside exceptions
+    "PLR0913",        # too many args (FastAPI DI)
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["PLR2004"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+no_implicit_optional = true
+check_untyped_defs = true
+files = ["app"]
+exclude = ["alembic/"]
+
+[[tool.mypy.overrides]]
+module = ["firebase_admin.*", "google.genai.*", "google.cloud.*"]
+ignore_missing_imports = true

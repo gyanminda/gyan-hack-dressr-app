@@ -1,0 +1,20 @@
+{
+  "comment": "Dev/preview image URLs for the curated feed. These are picsum.photos placeholders keyed by outfit id. Production must provide a manifest that references real Dressr-generated images hosted under gs://<GCS_BUCKET>/curated/. See scripts/README.md.",
+  "images": {
+    "curated_01": "https://picsum.photos/seed/curated_01/600/800",
+    "curated_02": "https://picsum.photos/seed/curated_02/600/800",
+    "curated_03": "https://picsum.photos/seed/curated_03/600/800",
+    "curated_04": "https://picsum.photos/seed/curated_04/600/800",
+    "curated_05": "https://picsum.photos/seed/curated_05/600/800",
+    "curated_06": "https://picsum.photos/seed/curated_06/600/800",
+    "curated_07": "https://picsum.photos/seed/curated_07/600/800",
+    "curated_08": "https://picsum.photos/seed/curated_08/600/800",
+    "curated_09": "https://picsum.photos/seed/curated_09/600/800",
+    "curated_10": "https://picsum.photos/seed/curated_10/600/800",
+    "curated_11": "https://picsum.photos/seed/curated_11/600/800",
+    "curated_12": "https://picsum.photos/seed/curated_12/600/800",
+    "curated_13": "https://picsum.photos/seed/curated_13/600/800",
+    "curated_14": "https://picsum.photos/seed/curated_14/600/800",
+    "curated_15": "https://picsum.photos/seed/curated_15/600/800"
+  }
+}

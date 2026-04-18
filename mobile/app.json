@@ -1,0 +1,71 @@
+{
+  "expo": {
+    "name": "Dressr",
+    "slug": "dressr",
+    "scheme": "dressr",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#185FA5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gyanmatrix.dressr",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Dressr needs camera access to capture your photo for outfit generation.",
+        "NSPhotoLibraryUsageDescription": "Dressr needs photo library access to pick a photo for outfit generation.",
+        "NSPhotoLibraryAddUsageDescription": "Dressr needs permission to save generated outfits to your photo library."
+      }
+    },
+    "android": {
+      "package": "com.gyanmatrix.dressr",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#185FA5"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Dressr to access your camera to capture outfit photos."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Dressr to access your photos to pick an outfit base image."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Dressr to access your photos.",
+          "savePhotosPermission": "Allow Dressr to save generated outfits to your photo library."
+        }
+      ],
+      "expo-web-browser",
+      "@sentry/react-native"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

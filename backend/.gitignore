@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.installed.cfg
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Secrets (backstop — root .gitignore already covers these)
+.env
+.env.*
+!.env.example
+*-key.json
+dressr-key*.json
+firebase-adminsdk-*.json
+
+# Test / coverage / caches
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Local SQLite / scratch DBs
+*.sqlite
+*.sqlite3
+*.db
+
+# Ad-hoc blobs from manual testing
+tmp/
+tmp-uploads/
+*.gen.jpg
+*.gen.png
+
+# Logs
+*.log
+logs/

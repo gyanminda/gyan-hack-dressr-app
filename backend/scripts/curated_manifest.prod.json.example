@@ -1,0 +1,20 @@
+{
+  "comment": "Production curated images. Every URL must be a public or signed object in the Dressr GCS bucket (gs://<GCS_BUCKET>/curated/). Generated via the bootstrap pipeline documented in scripts/README.md. Never commit picsum.photos URLs to a prod manifest.",
+  "images": {
+    "curated_01": "https://storage.googleapis.com/dressr-bucket/curated/curated_01.jpg",
+    "curated_02": "https://storage.googleapis.com/dressr-bucket/curated/curated_02.jpg",
+    "curated_03": "https://storage.googleapis.com/dressr-bucket/curated/curated_03.jpg",
+    "curated_04": "https://storage.googleapis.com/dressr-bucket/curated/curated_04.jpg",
+    "curated_05": "https://storage.googleapis.com/dressr-bucket/curated/curated_05.jpg",
+    "curated_06": "https://storage.googleapis.com/dressr-bucket/curated/curated_06.jpg",
+    "curated_07": "https://storage.googleapis.com/dressr-bucket/curated/curated_07.jpg",
+    "curated_08": "https://storage.googleapis.com/dressr-bucket/curated/curated_08.jpg",
+    "curated_09": "https://storage.googleapis.com/dressr-bucket/curated/curated_09.jpg",
+    "curated_10": "https://storage.googleapis.com/dressr-bucket/curated/curated_10.jpg",
+    "curated_11": "https://storage.googleapis.com/dressr-bucket/curated/curated_11.jpg",
+    "curated_12": "https://storage.googleapis.com/dressr-bucket/curated/curated_12.jpg",
+    "curated_13": "https://storage.googleapis.com/dressr-bucket/curated/curated_13.jpg",
+    "curated_14": "https://storage.googleapis.com/dressr-bucket/curated/curated_14.jpg",
+    "curated_15": "https://storage.googleapis.com/dressr-bucket/curated/curated_15.jpg"
+  }
+}
